@@ -1,4 +1,4 @@
-package MultiThereading;
+package MultiThereading.Thread;
 
 class MyThread1 extends Thread{
     @Override

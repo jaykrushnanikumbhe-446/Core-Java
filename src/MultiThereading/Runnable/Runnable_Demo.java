@@ -1,4 +1,4 @@
-package MultiThereading;
+package MultiThereading.Runnable;
 
 class A implements Runnable{
     @Override

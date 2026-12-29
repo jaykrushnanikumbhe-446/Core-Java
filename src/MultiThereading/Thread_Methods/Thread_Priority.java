@@ -1,4 +1,4 @@
-package MultiThereading;
+package MultiThereading.Thread_Methods;
 
 class Thread1 implements Runnable{
     @Override

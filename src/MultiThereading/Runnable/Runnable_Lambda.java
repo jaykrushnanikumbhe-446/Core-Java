@@ -1,4 +1,4 @@
-package MultiThereading;
+package MultiThereading.Runnable;
 
 class Run {
     Runnable obj1 = () -> {

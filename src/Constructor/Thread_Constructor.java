@@ -1,4 +1,4 @@
-package MultiThereading;
+package Constructor;
 
 class MyThr implements Runnable{
     MyThr(String name){
