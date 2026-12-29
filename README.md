@@ -1,4 +1,4 @@
-_Core Java Practice_
+**_Core Java Practice_**
 
 A collection of Java programs I wrote to build a strong foundation in Core Java.
 
